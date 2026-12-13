@@ -1,4 +1,4 @@
-FROM azul/zulu-openjdk:21.0.13.1
+FROM azul/zulu-openjdk:25.0.5.1
 WORKDIR /core
 COPY . .
 RUN ./gradlew clean build --info --stacktrace
